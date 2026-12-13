@@ -13,7 +13,7 @@ As of mid-2026, K3s builds natively on RISC-V (using an emulator), however an of
 The following commands should get you up and running with K3s:
 ```bash
 # Download
-curl -L -o /usr/local/bin/k3s.2 https://github.com/CARV-ICS-FORTH/k3s/releases/download/20260817/k3s-riscv64
+curl -L -o /usr/local/bin/k3s https://github.com/CARV-ICS-FORTH/k3s/releases/download/20260817/k3s-riscv64
 chmod +x /usr/local/bin/k3s
 
 # Install
